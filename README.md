@@ -2,8 +2,8 @@
 
 Kullanıcının niyetiyle boş bir tuvalden kişisel bir sayfaya evrilen **AI-native web uygulaması**.
 
-- **Canlı Demo:** `<CANLI_URL_BURAYA>` *(GitHub Pages veya Vercel linkiniz)*
-- **Demo Videosu (YouTube):** `<YOUTUBE_DEMO_LINKI_BURAYA>`
+- **Canlı Demo:**https://niyettuvalll.vercel.app/
+- **Demo Videosu (YouTube):**
 
 ---
 
