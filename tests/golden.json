@@ -1,0 +1,62 @@
+[
+  {
+    "id": "g01",
+    "intent": "Final sınavıma geri sayım koy",
+    "expectedType": "countdown",
+    "expectedTheme": "indigo"
+  },
+  {
+    "id": "g02",
+    "intent": "Bugünkü yapılacaklarım: sunumu bitir, testleri koş, repoyu paylaş",
+    "expectedType": "todo",
+    "expectedTheme": "emerald"
+  },
+  {
+    "id": "g03",
+    "intent": "İstanbul hava durumu",
+    "expectedType": "weather",
+    "expectedTheme": "sky"
+  },
+  {
+    "id": "g04",
+    "intent": "Tokyo saati",
+    "expectedType": "clock",
+    "expectedTheme": "slate"
+  },
+  {
+    "id": "g05",
+    "intent": "Haftalık çalışma saatlerim grafiği",
+    "expectedType": "chart",
+    "expectedTheme": "indigo"
+  },
+  {
+    "id": "g06",
+    "intent": "Günlük su takibi sayacı",
+    "expectedType": "counter",
+    "expectedTheme": "sky"
+  },
+  {
+    "id": "g07",
+    "intent": "Sık kullandığım linkler",
+    "expectedType": "link",
+    "expectedTheme": "amber"
+  },
+  {
+    "id": "g08",
+    "intent": "Ödev teslim tarihi 2026-12-24 23:59 için geri sayım ve ilerleme çubuğu",
+    "expectedType": "countdown",
+    "expectedTheme": "indigo"
+  },
+  {
+    "id": "g09",
+    "intent": "Alışveriş listesi: süt, kahve, ekmek",
+    "expectedType": "todo",
+    "expectedTheme": "emerald"
+  },
+  {
+    "id": "g10",
+    "intent": "Yarın saat 10:00'da ekip toplantısı var unutma",
+    "expectedType": "note",
+    "expectedTheme": "amber"
+  }
+]

@@ -1,0 +1,28 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Build
+dist
+dist-ssr
+*.local
+
+# Environment & Secrets (NEVER commit API keys!)
+.env
+.env.*
+!.env.example
+
+# Editor & Test artifacts
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
