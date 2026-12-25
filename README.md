@@ -1,3 +1,4 @@
+başvuru linki: https://youtu.be/P_jl2zDfwaU?si=Bi7d5HgqYl2enlKW
 # NiyetTuval — AI-Native Kişisel Tuval
 
 Kullanıcının niyetiyle boş bir tuvalden kişisel bir sayfaya evrilen **AI-native web uygulaması**.
